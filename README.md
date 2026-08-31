@@ -28,13 +28,13 @@ Setiap folder berdiri sendiri dan memiliki README tutorial, bagian kustomisasi, 
 
 | No. | Project | Level | Interaksi | Teknologi | Demo |
 |---:|---|---|---|---|:---:|
-| 01 | [Confetti Greeting](./web-projects/01-confetti-greeting/) | Pemula | Tombol confetti | HTML, CSS, Canvas Confetti | [Live Demo](https://dzareldeveloper.github.io/Birthday-/web-projects/01-confetti-greeting/) |
-| 02 | [Folding Birthday Card](./web-projects/02-folding-card/) | Pemula | Hover kartu 3D | HTML, CSS Transform | [Live Demo](https://dzareldeveloper.github.io/Birthday-/web-projects/02-folding-card/) |
-| 03 | [Envelope & Cake](./web-projects/03-envelope-cake/) | Pemula–Menengah | Buka amplop | HTML, CSS, jQuery | [Live Demo](https://dzareldeveloper.github.io/Birthday-/web-projects/03-envelope-cake/) |
-| 04 | [Surprise Gift](./web-projects/04-surprise-gift/) | Menengah | Buka hadiah | HTML, CSS, jQuery, Animate.css | [Live Demo](https://dzareldeveloper.github.io/Birthday-/web-projects/04-surprise-gift/) |
-| 05 | [Musical Birthday Card](./web-projects/05-musical-card/) | Menengah | Kartu dan musik | HTML Audio, CSS, JavaScript | [Live Demo](https://dzareldeveloper.github.io/Birthday-/web-projects/05-musical-card/) |
-| 06 | [Dynamic Birthday Letter](./web-projects/06-dynamic-letter/) | Menengah | Variasi melalui URL | HTML, CSS, JavaScript, jQuery | [Live Demo](https://dzareldeveloper.github.io/Birthday-/web-projects/06-dynamic-letter/) |
-| 07 | [Multi-Page Celebration](./web-projects/07-multi-page-celebration/) | Menengah–Lanjut | Countdown, fireworks, pesan, bunga, musik | HTML, CSS, JavaScript, GSAP | [Live Demo](https://dzareldeveloper.github.io/Birthday-/web-projects/07-multi-page-celebration/) |
+| 01 | [Confetti Greeting](./web-projects/01-confetti-greeting/) | Pemula | Tombol confetti | HTML, CSS, Canvas Confetti | [Live Demo](https://dzareldeveloper.github.io/Birthday-Project-Collection/web-projects/01-confetti-greeting/) |
+| 02 | [Folding Birthday Card](./web-projects/02-folding-card/) | Pemula | Hover kartu 3D | HTML, CSS Transform | [Live Demo](https://dzareldeveloper.github.io/Birthday-Project-Collection/web-projects/02-folding-card/) |
+| 03 | [Envelope & Cake](./web-projects/03-envelope-cake/) | Pemula–Menengah | Buka amplop | HTML, CSS, jQuery | [Live Demo](https://dzareldeveloper.github.io/Birthday-Project-Collection/web-projects/03-envelope-cake/) |
+| 04 | [Surprise Gift](./web-projects/04-surprise-gift/) | Menengah | Buka hadiah | HTML, CSS, jQuery, Animate.css | [Live Demo](https://dzareldeveloper.github.io/Birthday-Project-Collection/web-projects/04-surprise-gift/) |
+| 05 | [Musical Birthday Card](./web-projects/05-musical-card/) | Menengah | Kartu dan musik | HTML Audio, CSS, JavaScript | [Live Demo](https://dzareldeveloper.github.io/Birthday-Project-Collection/web-projects/05-musical-card/) |
+| 06 | [Dynamic Birthday Letter](./web-projects/06-dynamic-letter/) | Menengah | Variasi melalui URL | HTML, CSS, JavaScript, jQuery | [Live Demo](https://dzareldeveloper.github.io/Birthday-Project-Collection/web-projects/06-dynamic-letter/) |
+| 07 | [Multi-Page Celebration](./web-projects/07-multi-page-celebration/) | Menengah–Lanjut | Countdown, fireworks, pesan, bunga, musik | HTML, CSS, JavaScript, GSAP | [Live Demo](https://dzareldeveloper.github.io/Birthday-Project-Collection/web-projects/07-multi-page-celebration/) |
 
 ## Script Projects
 
@@ -56,8 +56,8 @@ Setiap folder berdiri sendiri dan memiliki README tutorial, bagian kustomisasi, 
 ### Seluruh web project
 
 ```bash
-git clone https://github.com/DzarelDeveloper/Birthday-.git
-cd Birthday-
+git clone https://github.com/DzarelDeveloper/Birthday-Project-Collection.git
+cd Birthday-Project-Collection
 python -m http.server 8000
 ```
 
@@ -96,7 +96,7 @@ Sebagian web project memuat Canvas Confetti, jQuery, Animate.css, GSAP, Google F
 ## Struktur Repository
 
 ```text
-Birthday-/
+Birthday-Project-Collection/
 ├── web-projects/
 │   ├── 01-confetti-greeting/
 │   ├── 02-folding-card/
