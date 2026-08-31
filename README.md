@@ -24,14 +24,14 @@ Seluruh project dapat dipelajari secara terpisah. Tidak ada backend, database, p
 
 ## Koleksi Project
 
-| No. | Project | Level | Interaksi | Teknologi Utama |
-|---:|---|---|---|---|
-| 01 | [Confetti Greeting](./projects/01-confetti-greeting/) | Pemula | Klik tombol untuk confetti | HTML, CSS, Canvas Confetti |
-| 02 | [Folding Birthday Card](./projects/02-folding-card/) | Pemula | Hover untuk membuka kartu | HTML, CSS 3D Transform |
-| 03 | [Envelope & Cake](./projects/03-envelope-cake/) | Pemula–Menengah | Klik amplop untuk membuka surat | HTML, CSS, jQuery |
-| 04 | [Surprise Gift](./projects/04-surprise-gift/) | Menengah | Klik hadiah untuk animasi kejutan | HTML, CSS, jQuery, Animate.css |
-| 05 | [Musical Birthday Card](./projects/05-musical-card/) | Menengah | Putar musik dan baca kartu | HTML Audio, CSS, JavaScript |
-| 06 | [Dynamic Birthday Letter](./projects/06-dynamic-letter/) | Menengah | Konten berubah melalui parameter URL | HTML, CSS, JavaScript, jQuery |
+| No. | Project | Level | Interaksi | Teknologi Utama | Demo |
+|---:|---|---|---|---|:---:|
+| 01 | [Confetti Greeting](./projects/01-confetti-greeting/) | Pemula | Klik tombol untuk confetti | HTML, CSS, Canvas Confetti | [Live Demo](https://dzareldeveloper.github.io/Birthday-/projects/01-confetti-greeting/) |
+| 02 | [Folding Birthday Card](./projects/02-folding-card/) | Pemula | Hover untuk membuka kartu | HTML, CSS 3D Transform | [Live Demo](https://dzareldeveloper.github.io/Birthday-/projects/02-folding-card/) |
+| 03 | [Envelope & Cake](./projects/03-envelope-cake/) | Pemula–Menengah | Klik amplop untuk membuka surat | HTML, CSS, jQuery | [Live Demo](https://dzareldeveloper.github.io/Birthday-/projects/03-envelope-cake/) |
+| 04 | [Surprise Gift](./projects/04-surprise-gift/) | Menengah | Klik hadiah untuk animasi kejutan | HTML, CSS, jQuery, Animate.css | [Live Demo](https://dzareldeveloper.github.io/Birthday-/projects/04-surprise-gift/) |
+| 05 | [Musical Birthday Card](./projects/05-musical-card/) | Menengah | Putar musik dan baca kartu | HTML Audio, CSS, JavaScript | [Live Demo](https://dzareldeveloper.github.io/Birthday-/projects/05-musical-card/) |
+| 06 | [Dynamic Birthday Letter](./projects/06-dynamic-letter/) | Menengah | Konten berubah melalui parameter URL | HTML, CSS, JavaScript, jQuery | [Live Demo](https://dzareldeveloper.github.io/Birthday-/projects/06-dynamic-letter/) |
 
 > Buka README di dalam setiap folder untuk mengikuti tutorial, memahami alur program, dan menemukan bagian yang dapat dikustomisasi.
 
