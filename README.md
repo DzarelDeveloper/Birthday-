@@ -1,55 +1,59 @@
 <div align="center">
 
-# 🎂 Birthday Web Collection
+# 🎂 Birthday Project Collection
 
-**Koleksi enam kartu ucapan ulang tahun interaktif berbasis HTML, CSS, dan JavaScript—disusun dari pengalaman paling sederhana hingga interaksi yang lebih lengkap.**
+**Sembilan project ulang tahun dalam satu repository: tujuh pengalaman web interaktif serta dua program berbasis Python dan C++.**
 
 [![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
 [![CSS](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
-[![Projects](https://img.shields.io/badge/Projects-6-8B5CF6)](#koleksi-project)
+[![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![C++](https://img.shields.io/badge/C++-17-00599C?logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![Projects](https://img.shields.io/badge/Projects-9-8B5CF6)](#web-projects)
 [![License](https://img.shields.io/badge/License-MIT-22C55E.svg)](./LICENSE)
 
-[Koleksi](#koleksi-project) · [Mulai](#cara-menjalankan) · [Kustomisasi](#panduan-kustomisasi) · [Struktur](#struktur-repository)
+[Web Projects](#web-projects) · [Script Projects](#script-projects) · [Cara Menjalankan](#cara-menjalankan) · [Struktur](#struktur-repository)
 
 </div>
 
 ---
 
-## Tentang Project
+## Tentang Koleksi
 
-**Birthday Web Collection** adalah kumpulan mini-project web statis untuk membuat ucapan ulang tahun digital yang lebih menarik daripada pesan teks biasa. Setiap project menawarkan gaya dan interaksi berbeda: confetti, kartu lipat 3D, amplop animasi, hadiah kejutan, musik, dan surat dinamis.
+**Birthday Project Collection** menggabungkan project bertema ulang tahun yang sebelumnya tersebar menjadi jalur belajar yang lebih teratur. Project web dipisahkan dari program desktop/terminal agar teknologi, cara menjalankan, dan tujuan belajarnya tidak tercampur.
 
-Seluruh project dapat dipelajari secara terpisah. Tidak ada backend, database, proses build, atau instalasi package. Cukup buka file `index.html` atau jalankan melalui local server.
+Setiap folder berdiri sendiri dan memiliki README tutorial, bagian kustomisasi, tantangan, serta checklist. Repository sumber yang menjadi asal project tetap tersedia dan tidak diubah oleh proses konsolidasi ini.
 
-## Koleksi Project
+## Web Projects
 
-| No. | Project | Level | Interaksi | Teknologi Utama | Demo |
+| No. | Project | Level | Interaksi | Teknologi | Demo |
 |---:|---|---|---|---|:---:|
-| 01 | [Confetti Greeting](./projects/01-confetti-greeting/) | Pemula | Klik tombol untuk confetti | HTML, CSS, Canvas Confetti | [Live Demo](https://dzareldeveloper.github.io/Birthday-/projects/01-confetti-greeting/) |
-| 02 | [Folding Birthday Card](./projects/02-folding-card/) | Pemula | Hover untuk membuka kartu | HTML, CSS 3D Transform | [Live Demo](https://dzareldeveloper.github.io/Birthday-/projects/02-folding-card/) |
-| 03 | [Envelope & Cake](./projects/03-envelope-cake/) | Pemula–Menengah | Klik amplop untuk membuka surat | HTML, CSS, jQuery | [Live Demo](https://dzareldeveloper.github.io/Birthday-/projects/03-envelope-cake/) |
-| 04 | [Surprise Gift](./projects/04-surprise-gift/) | Menengah | Klik hadiah untuk animasi kejutan | HTML, CSS, jQuery, Animate.css | [Live Demo](https://dzareldeveloper.github.io/Birthday-/projects/04-surprise-gift/) |
-| 05 | [Musical Birthday Card](./projects/05-musical-card/) | Menengah | Putar musik dan baca kartu | HTML Audio, CSS, JavaScript | [Live Demo](https://dzareldeveloper.github.io/Birthday-/projects/05-musical-card/) |
-| 06 | [Dynamic Birthday Letter](./projects/06-dynamic-letter/) | Menengah | Konten berubah melalui parameter URL | HTML, CSS, JavaScript, jQuery | [Live Demo](https://dzareldeveloper.github.io/Birthday-/projects/06-dynamic-letter/) |
+| 01 | [Confetti Greeting](./web-projects/01-confetti-greeting/) | Pemula | Tombol confetti | HTML, CSS, Canvas Confetti | [Live Demo](https://dzareldeveloper.github.io/Birthday-/web-projects/01-confetti-greeting/) |
+| 02 | [Folding Birthday Card](./web-projects/02-folding-card/) | Pemula | Hover kartu 3D | HTML, CSS Transform | [Live Demo](https://dzareldeveloper.github.io/Birthday-/web-projects/02-folding-card/) |
+| 03 | [Envelope & Cake](./web-projects/03-envelope-cake/) | Pemula–Menengah | Buka amplop | HTML, CSS, jQuery | [Live Demo](https://dzareldeveloper.github.io/Birthday-/web-projects/03-envelope-cake/) |
+| 04 | [Surprise Gift](./web-projects/04-surprise-gift/) | Menengah | Buka hadiah | HTML, CSS, jQuery, Animate.css | [Live Demo](https://dzareldeveloper.github.io/Birthday-/web-projects/04-surprise-gift/) |
+| 05 | [Musical Birthday Card](./web-projects/05-musical-card/) | Menengah | Kartu dan musik | HTML Audio, CSS, JavaScript | [Live Demo](https://dzareldeveloper.github.io/Birthday-/web-projects/05-musical-card/) |
+| 06 | [Dynamic Birthday Letter](./web-projects/06-dynamic-letter/) | Menengah | Variasi melalui URL | HTML, CSS, JavaScript, jQuery | [Live Demo](https://dzareldeveloper.github.io/Birthday-/web-projects/06-dynamic-letter/) |
+| 07 | [Multi-Page Celebration](./web-projects/07-multi-page-celebration/) | Menengah–Lanjut | Countdown, fireworks, pesan, bunga, musik | HTML, CSS, JavaScript, GSAP | [Live Demo](https://dzareldeveloper.github.io/Birthday-/web-projects/07-multi-page-celebration/) |
 
-> Buka README di dalam setiap folder untuk mengikuti tutorial, memahami alur program, dan menemukan bagian yang dapat dikustomisasi.
+## Script Projects
+
+| No. | Project | Level | Interface | Teknologi | Menjalankan |
+|---:|---|---|---|---|---|
+| 01 | [Python Turtle Birthday](./script-projects/01-python-turtle-birthday/) | Pemula | Graphics Window | Python, Turtle | `python main.py` |
+| 02 | [C++ Console Birthday](./script-projects/02-cpp-console-birthday/) | Pemula–Menengah | CLI | C++ | `g++ main.cpp -o birthday` |
 
 ## Jalur Belajar
 
-1. Mulai dari **Project 01** untuk memahami struktur halaman, styling, dan event klik.
-2. Pelajari **Project 02** untuk melihat transformasi dan perspektif 3D menggunakan CSS.
-3. Lanjutkan ke **Project 03–04** untuk event DOM dan animasi berbasis jQuery.
-4. Gunakan **Project 05** untuk mempelajari HTML Audio dan event play/pause.
-5. Akhiri dengan **Project 06** untuk memahami parameter URL serta konten dinamis.
+1. Pelajari **Web 01–02** untuk fondasi HTML, CSS, event sederhana, dan transformasi.
+2. Lanjutkan ke **Web 03–06** untuk manipulasi DOM, animasi, audio, dan parameter URL.
+3. Gunakan **Web 07** untuk memahami alur beberapa halaman dan timeline animasi.
+4. Coba **Script 01** untuk grafis Turtle dan koordinat.
+5. Akhiri dengan **Script 02** untuk input, output, fungsi, loop, dan kompilasi C++.
 
 ## Cara Menjalankan
 
-### Opsi 1 — Buka langsung
-
-Masuk ke salah satu folder project lalu buka `index.html` menggunakan browser.
-
-### Opsi 2 — Local server (direkomendasikan)
+### Seluruh web project
 
 ```bash
 git clone https://github.com/DzarelDeveloper/Birthday-.git
@@ -57,72 +61,64 @@ cd Birthday-
 python -m http.server 8000
 ```
 
-Kemudian buka:
+Buka `http://localhost:8000/web-projects/01-confetti-greeting/`. Jika `python` tidak tersedia, gunakan `python3`. Live Server di Visual Studio Code juga dapat digunakan.
 
-```text
-http://localhost:8000/projects/01-confetti-greeting/
+### Python Turtle
+
+```bash
+cd script-projects/01-python-turtle-birthday
+python main.py
 ```
 
-Jika perintah `python` tidak tersedia, gunakan `python3`. Kamu juga dapat memakai ekstensi **Live Server** di Visual Studio Code.
+### C++ Console
+
+```bash
+cd script-projects/02-cpp-console-birthday
+g++ main.cpp -std=c++17 -o birthday
+./birthday
+```
+
+Pada Windows, hasil kompilasi biasanya dijalankan dengan `birthday.exe`. Implementasi C++ menggunakan `unistd.h`, sehingga paling langsung dijalankan pada Linux/macOS atau lingkungan kompatibel POSIX.
 
 ## Panduan Kustomisasi
 
-Pada setiap project, kamu dapat mengganti:
-
-- Nama penerima pada `index.html`.
-- Isi pesan dan nama pengirim.
-- Warna, ukuran, font, serta tata letak pada `style.css`.
-- Foto atau ilustrasi melalui atribut `src` pada elemen `<img>`.
-- Musik pada Project 05 dengan mengganti `hbd.mp3`.
-- Perilaku animasi dan interaksi pada `script.js`.
-
-Setelah mengubah isi, periksa kembali tampilannya pada desktop dan perangkat mobile.
+- Ganti nama penerima, isi pesan, dan nama pengirim.
+- Gunakan aset gambar dan audio yang memiliki izin.
+- Hindari mencantumkan nomor telepon, alamat, email pribadi, atau data sensitif.
+- Periksa seluruh URL eksternal sebelum memublikasikan halaman.
+- Uji web project pada desktop dan mobile.
+- Baca README di setiap folder sebelum mengubah program.
 
 ## Dependensi Eksternal
 
-Beberapa animasi membutuhkan koneksi internet karena dimuat melalui CDN:
-
-| Library / Asset | Digunakan oleh |
-|---|---|
-| Canvas Confetti | Project 01 |
-| jQuery | Project 03, 04, dan 06 |
-| Animate.css | Project 04 |
-| Google Fonts / Normalize.css | Beberapa project |
-| Gambar eksternal | Project 02, 04, dan 05 |
-
-Jika CDN atau gambar eksternal tidak tersedia, sebagian tampilan atau animasi mungkin tidak bekerja. Untuk penggunaan jangka panjang, simpan aset yang memiliki izin penggunaan secara lokal dan perbarui referensinya.
+Sebagian web project memuat Canvas Confetti, jQuery, Animate.css, GSAP, Google Fonts, dan gambar melalui CDN. Koneksi internet mungkin dibutuhkan. Browser juga dapat memblokir autoplay audio sampai pengguna berinteraksi dengan halaman.
 
 ## Struktur Repository
 
 ```text
 Birthday-/
-├── projects/
+├── web-projects/
 │   ├── 01-confetti-greeting/
 │   ├── 02-folding-card/
 │   ├── 03-envelope-cake/
 │   ├── 04-surprise-gift/
 │   ├── 05-musical-card/
-│   └── 06-dynamic-letter/
+│   ├── 06-dynamic-letter/
+│   └── 07-multi-page-celebration/
+├── script-projects/
+│   ├── 01-python-turtle-birthday/
+│   └── 02-cpp-console-birthday/
 ├── LICENSE
 └── README.md
 ```
 
-Setiap folder project memiliki entry point `index.html`, stylesheet, file JavaScript jika diperlukan, aset lokal, dan README tutorial.
+## Privasi dan Keamanan
 
-## Catatan Browser
-
-- Gunakan browser modern seperti Chrome, Firefox, Edge, atau Safari.
-- Browser biasanya memblokir autoplay audio sampai pengguna berinteraksi dengan halaman.
-- Efek hover pada kartu lipat lebih nyaman digunakan dengan mouse; pengalaman layar sentuh dapat berbeda.
-- Dukungan responsif berbeda pada setiap project karena koleksi ini berfokus pada eksplorasi animasi web.
-
-## Privasi dan Penggunaan Aset
-
-Jangan memasukkan nomor telepon, alamat, email pribadi, atau foto sensitif jika halaman akan dipublikasikan. Pastikan gambar, musik, font, dan aset eksternal yang digunakan memiliki izin yang sesuai.
+Versi konsolidasi menghapus tujuan nomor WhatsApp pribadi dari project multi-page dan menggunakan tautan balasan generik. Jika parameter URL akan ditampilkan ke halaman, gunakan `textContent`, bukan menyisipkan input pengguna langsung melalui `innerHTML`.
 
 ## Kontribusi
 
-Issue dan pull request dipersilakan. Pertahankan setiap project agar mudah dipelajari, hindari memasukkan data pribadi, dan sertakan dokumentasi jika menambah dependensi atau variasi baru.
+Issue dan pull request dipersilakan. Pertahankan project agar mudah dipelajari, dokumentasikan dependensi, dan jangan menyertakan data pribadi atau aset tanpa izin.
 
 ## Author
 

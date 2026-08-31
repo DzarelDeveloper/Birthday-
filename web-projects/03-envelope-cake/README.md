@@ -15,7 +15,7 @@ Ucapan ulang tahun dalam amplop animasi dengan ilustrasi kue dan lilin.
 python -m http.server 8000
 ```
 
-Buka `http://localhost:8000/projects/03-envelope-cake/`.
+Buka `http://localhost:8000/web-projects/03-envelope-cake/`.
 
 ## Cara Menggunakan
 

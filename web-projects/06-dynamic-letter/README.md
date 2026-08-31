@@ -19,8 +19,8 @@ python -m http.server 8000
 Buka salah satu URL berikut:
 
 ```text
-http://localhost:8000/projects/06-dynamic-letter/
-http://localhost:8000/projects/06-dynamic-letter/?seg=fundraisers
+http://localhost:8000/web-projects/06-dynamic-letter/
+http://localhost:8000/web-projects/06-dynamic-letter/?seg=fundraisers
 ```
 
 ## Cara Kerja

@@ -15,7 +15,7 @@ Kartu ulang tahun bergaya lipat 3D yang terbuka ketika pointer diarahkan ke kart
 python -m http.server 8000
 ```
 
-Buka `http://localhost:8000/projects/02-folding-card/`.
+Buka `http://localhost:8000/web-projects/02-folding-card/`.
 
 ## Cara Menggunakan
 

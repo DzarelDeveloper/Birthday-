@@ -15,7 +15,7 @@ Kartu ucapan panjang dengan gambar, musik lokal, dan perubahan efek visual berda
 python -m http.server 8000
 ```
 
-Buka `http://localhost:8000/projects/05-musical-card/`.
+Buka `http://localhost:8000/web-projects/05-musical-card/`.
 
 ## Cara Menggunakan
 

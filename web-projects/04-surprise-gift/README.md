@@ -15,7 +15,7 @@ Kotak hadiah interaktif yang terbuka ketika diklik, menampilkan kejutan dan ucap
 python -m http.server 8000
 ```
 
-Buka `http://localhost:8000/projects/04-surprise-gift/`.
+Buka `http://localhost:8000/web-projects/04-surprise-gift/`.
 
 ## Cara Menggunakan
 

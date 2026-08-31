@@ -17,7 +17,7 @@ Dari root repository:
 python -m http.server 8000
 ```
 
-Buka `http://localhost:8000/projects/01-confetti-greeting/`.
+Buka `http://localhost:8000/web-projects/01-confetti-greeting/`.
 
 ## Cara Menggunakan
 
